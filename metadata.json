@@ -1,0 +1,6 @@
+{
+  "name": "Richfield Connect",
+  "description": "Richfield Connect is an academic social engagement platform and study task management dashboard for Richfield student networking, academic profiles, task tracking, and discussion feeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
